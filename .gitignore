@@ -1,0 +1,12 @@
+/.tools/
+/out/
+/sourcemap.json
+*.rbxl.lock
+*.rbxlx.lock
+*.rbxm.lock
+*.rbxmx.lock
+*.rbxlx
+!/Lumen.rbxlx
+*.log
+.DS_Store
+Thumbs.db
