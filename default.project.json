@@ -1,0 +1,35 @@
+{
+  "name": "Lumen",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedFirst": {
+      "Welcome": { "$path": "src/early/Welcome.client.luau" }
+    },
+    "ReplicatedStorage": {
+      "Lumen": { "$path": "src/shared" },
+      "Orrery": { "$path": "assets/Orrery.model.json" },
+      "Aurora": { "$path": "assets/Aurora.model.json" }
+    },
+    "ServerScriptService": {
+      "Lumen": { "$path": "src/server" }
+    },
+    "StarterGui": {
+      "$properties": {
+        "ScreenOrientation": "Sensor"
+      }
+    },
+    "StarterPlayer": {
+      "$properties": {
+        "EnableMouseLockOption": false
+      },
+      "StarterPlayerScripts": {
+        "Lumen": { "$path": "src/client" }
+      }
+    },
+    "Players": {
+      "$properties": {
+        "CharacterAutoLoads": false
+      }
+    }
+  }
+}

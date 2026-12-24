@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.rbxl binary
+/Lumen-Play.html -diff linguist-generated=true
+/Lumen.rbxlx -diff linguist-generated=true
+*.rbxm binary
+*.png binary
+*.jpg binary
+assets/*.model.json -diff linguist-generated=true
